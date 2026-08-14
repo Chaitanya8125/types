@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Three types of functions </title>
+  </head>
+  <body>
+    <h2>click buttons to invoke diffrent function on types</h2>
+    <button onclick="greet Declaration()">Function Declaration</button>
+    <button onclick="greet Definition()">Function Definition</button>
+    <button onclick="greet Arrow()">Arrow Function</button>
+    <p id="output"></p>
+    <script>
+      const output=document.getElementById("output");
+      output.innerText="hello from function declaration!";
+     
+      output.innerText="hello from function definition(expression)";
+      output.innerText="hello from Arrow Function";
+
+    </script>
+  </body>
+</html>
